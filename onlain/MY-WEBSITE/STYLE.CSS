@@ -1,0 +1,192 @@
+body {
+  direction: ltr;
+  /* font-family: nav; */
+}
+
+@font-face {
+  font-family: nav;
+  src: url(../FONT/pacifico.woff);
+}
+nav { 
+  box-shadow: #010000 0px 1px 15px;
+  background-color: #29b95e;
+padding-top: 1px;
+padding-bottom: 1px; 
+
+}
+
+/* Nav Link*/
+.nav-link {
+  letter-spacing: 1px;
+  color: rgb(255, 255, 255);
+  padding: 5px 15px;
+  transition: transform 0.3s ease;
+}
+.nav-link:hover {
+  background-color: #ffffff;
+  color: #000000;
+   transform: translateX(1px);
+   text-decoration: underline;
+}
+
+ul {
+ font-family: 'Times New Roman', Times, serif;
+
+  font-weight: bold;
+  font-size: 20px;
+  font-style: oblique;
+}
+.TITEL-HADER {
+  color: rgb(255, 255, 255);
+  margin-left: 40%;
+  /* font-family: nav; */
+}
+#titell-home {
+  /* text-shadow: #010000 2px 0px 3px; */
+  font-size: 35px;
+}
+#home {
+  background-color: #ffffff;
+}
+#IMG-HOME {
+  width: 50%;
+  margin-top: 1%;
+  margin-left: 20% !important;
+  transition: transform 0.9s ease;
+}
+#IMG-HOME:hover {
+  transform: translateY(-8px);
+}
+
+#img-about {
+  width: 99%;
+  height: 110%;
+  margin-left: -1%;
+  transition: transform 0.4s ease;
+}
+#img-about:hover{
+  transform: translateX(10px);
+}
+#P-ABOUTE {
+  font-size: 18px;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   font-style: oblique;
+}
+
+#P-SERVES-POTFLUO {
+  color: #000000;
+   font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   font-style: oblique;
+}
+h2,h1{
+  color: #4c00ff;
+  
+}
+ #taireli-cart{
+  color: #2200ff;
+ }
+.card-text{ font-family: 'Times New Roman', Times, serif;
+   font-weight: bold;
+   font-style: oblique;}
+
+   #taireli-cart:hover{
+    color: #ffffff;
+   }
+
+/* Cards */
+.card {
+
+  border-radius: 15px;
+  border-top-right-radius: 20px;
+  border-top-left-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover{
+  background-color: #29b95e;
+  transform: translateY(-10px);
+  box-shadow: 3px 9px 15px rgb(0, 0, 0);
+}
+.card img {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  height: 200px;
+  
+  object-fit: cover;
+}
+#ICON-IMG {
+  margin-left: 3.5% !important;
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  border: blue 2px solid;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#ICON-IMG:hover {
+  transform: translateY(-8px);
+}
+#A-ICON {
+  margin-left: 3%;
+}
+#progress-img{
+  transition: transform 0.3s ease;
+ border-radius: 20px;
+
+}
+#progress-img:hover{
+  transform: translateX(10px);
+}
+.progress-bar {
+ font-family: nav;
+  font-size: 24px;
+  color: #ffffff;
+}
+.progress {
+  height: 30px;
+  border-radius: 50px;
+  margin-left: 8%;
+  background-color: #c0d4cb;
+}
+
+#p-skils {
+  margin-left: 9%;
+  color: #2f00ff;
+}
+
+#skills-img {
+  width: 30px;
+  border-radius: 50px;
+}
+<!--form-- > 
+label {
+  display: block;
+  margin: 15px 5px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  
+}
+
+button {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  width: 100%;
+  background-color: #29b95e;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 8px;
+}
+
+button:hover {
+  background-color: #6ec92d;
+  color: #2200ff;
+}
